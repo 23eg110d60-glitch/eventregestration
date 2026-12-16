@@ -52,6 +52,14 @@
             <artifactId>h2</artifactId>
             <scope>runtime</scope>
         </dependency>
+             <!-- PostgreSQL Database -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
+        <!-- JWT (JJWT 0.12.x) -->
 
         <!-- JWT (JJWT 0.12.x) -->
         <dependency>
