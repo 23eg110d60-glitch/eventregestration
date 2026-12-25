@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+middleware/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+backend/target/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+middleware/.env
+frontend/.env
+
+# Python / unrelated subprojects
+.venv/
+__pycache__/
+customer-sentiment-analysis/
+
+# IDE & OS
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+.DS_Store
+Thumbs.db
+*.log
